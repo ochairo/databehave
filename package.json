@@ -33,11 +33,11 @@
     "signatures:check": "node scripts/check-signatures.mjs"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.2",
-    "@cyclonedx/cdxgen": "12.9.0",
-    "@microsoft/api-extractor": "^7.59.4",
-    "@playwright/test": "1.64.1",
-    "@types/node": "24.19.2",
+    "@biomejs/biome": "^2.6.9",
+    "@cyclonedx/cdxgen": "12.9.3",
+    "@microsoft/api-extractor": "^7.60.2",
+    "@playwright/test": "1.65.1",
+    "@types/node": "24.19.4",
     "github-slugger": "2.0.0",
     "remark-parse": "11.0.0",
     "typescript": "6.0.3",
